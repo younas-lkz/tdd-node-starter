@@ -1,0 +1,15 @@
+{
+  "creationDate": "2024-10-23T20:50:00",
+  "products": [
+    {
+      "name": "sac pas cher",
+      "price": 20,
+      "quantity": 2
+    },
+    {
+      "name": "chaussures très cher",
+      "price": 500,
+      "quantity": 1
+    }
+  ]
+}
